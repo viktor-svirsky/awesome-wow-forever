@@ -1,0 +1,8 @@
+title: Awesome WoW Forever
+description: A curated list of the best addons for World of Warcraft Forever, checked for Forever support and recent updates.
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - CONTRIBUTING.md
