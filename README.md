@@ -4,7 +4,7 @@
 
 WoW: Forever runs classic-era gameplay on the modern engine (interface 1.60.x), so many Classic Era addons don't work and some big names have no Forever build at all. Every addon here has a file tagged **WoW Forever** on its download page and was updated in the last six months. At most five per category, best first.
 
-A Forever tag means the author ships for Forever; it isn't a play test. Forever is still changing, and it restricts what addons can read in combat. If something on the list breaks, [open an issue](../../issues).
+A Forever tag means the author ships for Forever; it isn't a play test. Forever is still changing, and it restricts what addons can read in combat. If something on the list breaks, [open an issue](https://github.com/viktor-svirsky/awesome-wow-forever/issues).
 
 ## Contents
 
